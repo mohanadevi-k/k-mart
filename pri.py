@@ -1,2 +1,0 @@
-print("moni")
-print("buddy")
